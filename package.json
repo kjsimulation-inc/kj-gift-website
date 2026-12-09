@@ -1,0 +1,8 @@
+{
+  "name": "jincheng-shuanghe-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "金城跆拳道雙和館第一階段招生網站",
+  "scripts": {"dev": "node serve.mjs", "check": "node --check app.js"},
+  "engines": {"node": ">=18"}
+}

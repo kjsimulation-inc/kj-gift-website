@@ -1,0 +1,17 @@
+# Environment & Sensitive Credentials
+.env
+*.env
+*.pem
+*.key
+
+# Temporary files, QA screenshots & archives
+scratch/
+qa/
+.openai/
+*.tar.gz
+*.log
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
